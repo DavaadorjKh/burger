@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/burger/static/css/main.e155d311.css",
+    "main.js": "/burger/static/js/main.e4d7accc.js",
+    "static/js/453.b014bb5a.chunk.js": "/burger/static/js/453.b014bb5a.chunk.js",
+    "static/media/burger-logo.png": "/burger/static/media/burger-logo.6ccbd179446f357f033f.png",
+    "index.html": "/burger/index.html",
+    "main.e155d311.css.map": "/burger/static/css/main.e155d311.css.map",
+    "main.e4d7accc.js.map": "/burger/static/js/main.e4d7accc.js.map",
+    "453.b014bb5a.chunk.js.map": "/burger/static/js/453.b014bb5a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e155d311.css",
+    "static/js/main.e4d7accc.js"
+  ]
+}
